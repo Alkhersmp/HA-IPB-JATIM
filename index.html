@@ -170,6 +170,21 @@ dialog.lightbox img{border-radius:16px;max-height:82vh;width:100%;object-fit:con
 dialog.lightbox .cap{color:#fff;text-align:center;padding:12px;font-weight:600}
 dialog.lightbox button{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:1.15rem;cursor:pointer}
 
+
+/* Berita */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.news-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px 24px;display:flex;flex-direction:column}
+.news-card .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:12px}
+.news-card .meta .src{color:var(--gold);text-transform:uppercase;letter-spacing:.08em}
+.news-card h3{font-size:1.22rem;margin-bottom:10px}
+.news-card p{color:var(--muted);font-size:.94rem;margin:0 0 18px}
+.news-card a.more{margin-top:auto;align-self:flex-start;color:var(--green2);font-weight:800;font-size:.92rem;text-decoration:none}
+.news-card a.more:hover{text-decoration:underline}
+.news-note{margin-top:20px;color:var(--muted);font-size:.9rem}
+.news-note a{color:var(--green2);font-weight:700}
+@media(max-width:920px){.news-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.news-grid{grid-template-columns:1fr}}
+
 /* Kontak */
 .contact{background:linear-gradient(130deg,#0d3a21,#123a63);color:#fff;border-radius:26px;padding:clamp(30px,6vw,56px);display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
 .contact h2{font-size:clamp(1.8rem,4.5vw,2.5rem);margin-bottom:12px}
@@ -203,6 +218,7 @@ footer a{font-weight:600}
       <a href="#program">Program Kerja</a>
       <a href="#kegiatan">Kegiatan</a>
       <a href="#galeri">Galeri</a>
+      <a href="#berita">Berita</a>
       <a href="#kontak">Kontak</a>
     </nav>
   </div>
@@ -567,6 +583,56 @@ footer a{font-weight:600}
   </div>
 </section>
 
+<!-- BERITA -->
+<section id="berita" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="k">Berita IPB University</span>
+      <h2>Kabar Terbaru dari Almamater</h2>
+      <p>Berita pilihan dari situs resmi IPB University untuk para alumni di Jawa Timur.</p>
+    </div>
+    <div class="news-grid">
+      <article class="news-card">
+        <div class="meta"><span class="src">IPB University</span><span>24 Desember 2026</span></div>
+        <h3>IPB University Perkuat Keamanan Siber, Prioritaskan Perlindungan Data dan Keberlangsungan Layanan Digital</h3>
+        <p>IPB menindaklanjuti insiden keamanan siber sejak terdeteksi 9 Desember, memprioritaskan perlindungan data dan pemulihan layanan digital kampus.</p>
+        <a class="more" href="https://www.ipb.ac.id/news/index/2026/12/ipb-university-perkuat-keamanan-siber-prioritaskan-perlindungan-data-dan-keberlangsungan-layanan-digital/" target="_blank" rel="noopener">Baca selengkapnya ↗</a>
+      </article>
+      <article class="news-card">
+        <div class="meta"><span class="src">IPB University</span><span>23 Desember 2026</span></div>
+        <h3>Beras Porang Disebut Beras Diet, Pakar IPB University: Cermati Dulu Komposisi dan Kandungannya</h3>
+        <p>Pakar IPB mengingatkan manfaat beras porang bergantung kadar tepung porang dan serat glukomanannya; baca komposisi dan nilai gizi pada kemasan.</p>
+        <a class="more" href="https://www.ipb.ac.id/news/index/2026/12/beras-porang-disebut-beras-diet-pakar-ipb-university-cermati-dulu-komposisi-dan-kandungannya/" target="_blank" rel="noopener">Baca selengkapnya ↗</a>
+      </article>
+      <article class="news-card">
+        <div class="meta"><span class="src">IPB University</span><span>23 Desember 2026</span></div>
+        <h3>Capstone Agribisnis IPB University 2026 Gandeng 38 Mitra, Integrasikan Penilaian 3D Real-Time</h3>
+        <p>Pameran proyek capstone Agribisnis FEM IPB menggandeng 38 mitra dengan penilaian 3D real-time.</p>
+        <a class="more" href="https://www.ipb.ac.id/news/index/2026/12/capstone-agribisnis-ipb-university-2026-gandeng-38-mitra-integrasikan-penilaian-3d-real-time/" target="_blank" rel="noopener">Baca selengkapnya ↗</a>
+      </article>
+      <article class="news-card">
+        <div class="meta"><span class="src">IPB University</span><span>23 Desember 2026</span></div>
+        <h3>IPB University Perkuat Kemitraan Industri Kelapa Indonesia–Tiongkok, Jajaki Peluang Perdagangan dan Hilirisasi Inovasi</h3>
+        <p>Delegasi IPB ke Shanghai, Haikou, dan Wenchang menjajaki kerja sama riset, perdagangan, dan hilirisasi kelapa Indonesia-Tiongkok.</p>
+        <a class="more" href="https://www.ipb.ac.id/news/index/2026/12/ipb-university-perkuat-kemitraan-industri-kelapa-indonesia-tiongkok-jajaki-peluang-perdagangan-dan-hilirisasi-inovasi/" target="_blank" rel="noopener">Baca selengkapnya ↗</a>
+      </article>
+      <article class="news-card">
+        <div class="meta"><span class="src">IPB University</span><span>23 Desember 2026</span></div>
+        <h3>Genap 23 Tahun, PT BLST Hadirkan Botani Healthy Food &amp; Herbal Store</h3>
+        <p>Holding company IPB meresmikan Botani Store di Botani Square Bogor dan Pacific Place Jakarta, menghimpun 34 merek dan 230+ produk inovasi.</p>
+        <a class="more" href="https://www.ipb.ac.id/news/index/2026/12/genap-23-tahun-pt-blst-hadirkan-botani-healthy-food-herbal-store/" target="_blank" rel="noopener">Baca selengkapnya ↗</a>
+      </article>
+      <article class="news-card">
+        <div class="meta"><span class="src">IPB University</span><span>23 Desember 2026</span></div>
+        <h3>Delapan Tahun UNDROP, IPB University Dorong Perlindungan Implementasi Nyata Hak Petani</h3>
+        <p>Pusat Studi Agraria IPB dan Serikat Petani Indonesia mendorong sinergi akademisi, pemerintah, dan organisasi petani untuk implementasi nyata hak petani.</p>
+        <a class="more" href="https://www.ipb.ac.id/news/index/2026/12/delapan-tahun-undrop-ipb-university-dorong-perlindungan-implementasi-nyata-hak-petani/" target="_blank" rel="noopener">Baca selengkapnya ↗</a>
+      </article>
+    </div>
+    <p class="news-note">Sumber: <a href="https://www.ipb.ac.id/" target="_blank" rel="noopener">IPB University (ipb.ac.id)</a>, diambil 27 Desember 2026.</p>
+  </div>
+</section>
+
 <!-- KONTAK -->
 <section id="kontak" style="padding-top:8px">
   <div class="wrap">
@@ -618,7 +684,7 @@ links.addEventListener('click',function(e){
 });
 
 // Penanda menu aktif saat menggulir
-var secs=['beranda','profil','pengurus','program','kegiatan','galeri','kontak'];
+var secs=['beranda','profil','pengurus','program','kegiatan','galeri','berita','kontak'];
 var navA={};
 links.querySelectorAll('a').forEach(function(a){navA[a.getAttribute('href').slice(1)]=a;});
 var io=new IntersectionObserver(function(entries){
